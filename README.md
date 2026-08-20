@@ -212,16 +212,15 @@ Multilingual web application that translates text between different languages us
 🔹 System Design
 
 ---
-
 # 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=akashsj853&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akashsj853&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=akashsj853&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akashsj853&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="180"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=akashsj853&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=akashsj853&theme=tokyonight&hide_border=true" height="180"/>
 </p>
 
 ---
@@ -229,7 +228,7 @@ Multilingual web application that translates text between different languages us
 # 🏆 GitHub Achievements
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=akashsj853&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10" />
+  <img src="https://github-profile-trophy.vercel.app/?username=akashsj853&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=6" />
 </p>
 
 ---
@@ -237,10 +236,14 @@ Multilingual web application that translates text between different languages us
 # 🐍 Contribution Graph
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/akashsj853/akashsj853/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/akashsj853/akashsj853/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
 </p>
 
----
+<p align="center">
+  <b>💻 Keep Coding • Keep Building • Keep Growing 🚀</b>
+</p>
+
+
 
 # 🎯 2026 Goals
 
